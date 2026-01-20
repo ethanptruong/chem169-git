@@ -1,0 +1,2 @@
+This is a note for the chem-169-git repository.
+It's important to keep track of changes!
